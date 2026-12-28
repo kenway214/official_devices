@@ -34,6 +34,18 @@ def validate_devices(root: Path) -> None:
             raise ValidationError(f'{codename}: device download link does not match latest OTA')
 
 
+    for path in (api / 'updater/canary').glob('*.json'):
+        codename = path.stem
+        if codename not in devices:
+            raise ValidationError(f'{codename}: Canary feed has no device record')
+        feed = load_json(path)
+        if feed == []:
+            continue
+        validate_ota_feed(feed)
+        if not (api / 'updater/canary/changelogs' / f'{codename}.md').is_file():
+            raise ValidationError(f'{codename}: missing Canary changelog')
+
+
 if __name__ == '__main__':
     validate_devices(Path(__file__).resolve().parents[1])
     print('Device and OTA metadata validated')
