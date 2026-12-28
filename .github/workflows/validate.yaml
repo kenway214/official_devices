@@ -1,0 +1,22 @@
+name: Validate OTA metadata
+
+on:
+  push:
+    paths:
+      - 'API/**'
+      - 'tools/**'
+      - '.github/workflows/validate.yaml'
+  pull_request:
+    paths:
+      - 'API/**'
+      - 'tools/**'
+      - '.github/workflows/validate.yaml'
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate device catalog and OTA feeds
+        run: python3 tools/validate_devices.py

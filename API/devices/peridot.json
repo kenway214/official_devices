@@ -1,0 +1,16 @@
+{
+  "maintainers": [
+    "kenway214"
+  ],
+  "model": "Redmi Turbo 3 / POCO F6",
+  "vendor": "Xiaomi",
+  "codename": "peridot",
+  "codename_alt": "peridot",
+  "active": true,
+  "version": "17.2",
+  "release": "monthly",
+  "last_updated": "28 December 2026",
+  "download_link": "https://downloads.sourceforge.net/project/project-peridot/release-builds/ASCP-v7.0-peridot-OFFICIAL-20261228-0922.zip",
+  "archive": "https://sourceforge.net/projects/project-peridot/files/release-builds/",
+  "xda": null
+}
