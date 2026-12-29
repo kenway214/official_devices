@@ -1,15 +1,15 @@
 [
   {
-    "datetime": 1798494768,
+    "datetime": 1798533193,
     "files": [
       {
-        "filename": "ASCP-v7.0-peridot-OFFICIAL-20261228-2152.zip",
+        "filename": "ASCP-v7.0-peridot-OFFICIAL-20261229-0833.zip",
         "os_patch_level": "2026-12-01",
         "os_sdk_level": 37,
-        "sha256": "31b2ec1dc4b091d3a84f65a4c7a430fe0d40b823ddd91e966561e37b4ad500cc",
-        "size": 4205947739,
-        "url": "https://downloads.sourceforge.net/project/project-peridot/test-builds/ASCP-v7.0-peridot-OFFICIAL-20261228-2152.zip",
-        "ota_property_files": "payload_metadata.bin:4888:66449,payload.bin:4888:4205939531,payload_properties.txt:4205944477:155,apex_info.pb:2232:1551,care_map.pb:3830:1011,metadata:69:684,metadata.pb:821:1363                        "
+        "sha256": "9939fe8e227b2c8b7457eaaca84d9c5302cf282c2026e7d358c6cd667edd414a",
+        "size": 4205965731,
+        "url": "https://downloads.sourceforge.net/project/project-peridot/test-builds/ASCP-v7.0-peridot-OFFICIAL-20261229-0833.zip",
+        "ota_property_files": "payload_metadata.bin:4888:66449,payload.bin:4888:4205957523,payload_properties.txt:4205962469:155,apex_info.pb:2232:1551,care_map.pb:3830:1011,metadata:69:684,metadata.pb:821:1363                        "
       }
     ],
     "type": "ci",
